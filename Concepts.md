@@ -342,6 +342,9 @@ Rapid economic growth, unfortunately, hasn’t translated into shared prosperity
 [+LandTrusts](./Concepts_files/LandTrusts.md)
 
 **Value Capture**
+
+<https://www.youtube.com/watch?v=KVMGzkSgGXI&t=0s>
+
 <https://www.gfdrr.org/sites/default/files/publication/Land Value Capture.pdf>
 <https://www.manhattan-institute.org/building-fiscal-constraint-nyc-transit-projects>
 <https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3466847>
