@@ -32,7 +32,7 @@ The private appropriation of publicly generated land rent is a de-facto tax. It'
 4.) Directly states that moving around land titles doesn't actually produce any wealth and drains investment from productive enterprise.
 
 
-**Land unlike Capital and Labor is not a rivalrous good.**
+**Land unlike Capital and Labor is a rivalrous good.**
 <https://i.imgur.com/5NPgRzB.png>
 
 **Economic Capitalization -  Public goods are capitalized into land values.**
